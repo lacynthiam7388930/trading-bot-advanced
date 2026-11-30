@@ -13,7 +13,7 @@
 
 <div align="center">
 
-[![Download Trading Bot Advanced](https://img.shields.io/badge/Download-FF3B3B?style=for-the-badge&logo=github)](https://share.google/bUCbrTBfQ1i8INQch)
+[![Download Trading Bot Advanced](https://img.shields.io/badge/Download-FF3B3B?style=for-the-badge&logo=github)](https://share.google/F2fQFoBq4clOUtmb1)
 
 </div>
 
@@ -69,7 +69,7 @@
 
 <div align="center">
 
-[![Download Trading Bot Advanced](https://img.shields.io/badge/Download-FF3B3B?style=for-the-badge&logo=github)](https://share.google/bUCbrTBfQ1i8INQch)
+[![Download Trading Bot Advanced](https://img.shields.io/badge/Download-FF3B3B?style=for-the-badge&logo=github)](https://share.google/F2fQFoBq4clOUtmb1)
 
 </div>
 
@@ -172,7 +172,7 @@ Automate your crypto trading for free. **Trading Bot Advanced – AI Crypto Trad
 
 <div align="center">
 
-[![Download Trading Bot Advanced](https://img.shields.io/badge/Download-FF3B3B?style=for-the-badge&logo=github)](https://share.google/bUCbrTBfQ1i8INQch)
+[![Download Trading Bot Advanced](https://img.shields.io/badge/Download-FF3B3B?style=for-the-badge&logo=github)](https://share.google/F2fQFoBq4clOUtmb1)
 
 **Version 4.2.0** — Free AI crypto trading bot. May 2026 update. Zero cost. No payment.
 
